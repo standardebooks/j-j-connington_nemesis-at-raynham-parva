@@ -80,16 +80,3 @@ ol.inline > li > p:first-child{
 	}
 }
 /* end embedded numbered list */
-
-/* capitalize paper's name */
-#preface i:first-of-type{
-	text-transform: uppercase;
-}
-
-/* to format secret agent designation 7-DH and car number plate */
-#chapter-4 b,
-#chapter-7 b,
-#chapter-8 b,
-#chapter-13 b{
-	text-transform: uppercase;
-}

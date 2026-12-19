@@ -6,15 +6,6 @@
 			<reason>7-DH is secret agent designation like 007.</reason>
 		</ignore>
 	</file>
-	<file path="chapter-20.xhtml">
-		<ignore code="t-019">
-			<line>37</line>
-			<line>40</line>
-			<line>43</line>
-			<line>46</line>
-			<reason>Quotes for each paragraph in this blockquote.</reason>
-		</ignore>
-	</file>
 	<file path="preface.xhtml">
 		<ignore code="t-017">
 			<line>11</line>
